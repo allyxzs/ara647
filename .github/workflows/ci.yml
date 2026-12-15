@@ -1,0 +1,26 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  testar:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Versões
+        run: |
+          rustc --version
+          cargo --version
+      - name: Testes (100% offline)
+        run: cargo test
+      - name: Demo determinística e gráfico byte a byte
+        run: |
+          cargo build --release
+          chmod +x bin/ara647
+          ./bin/ara647 demo
+          ./bin/ara647 fundir exemplo/celular.vcf exemplo/gmail.csv exemplo/trabalho.vcf
+          ./bin/ara647 exportar exemplo/celular.vcf exemplo/gmail.csv
+          ./bin/ara647 grafico /tmp/grafico-647.svg
+          diff assets/grafico.svg /tmp/grafico-647.svg
