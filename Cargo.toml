@@ -1,0 +1,18 @@
+[package]
+name = "ara647"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 647 Sincronizador de Contatos — agenda igual em todos os serviços, local e sem crates externas"
+license = "MIT"
+
+[lib]
+name = "ara647"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara647"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
