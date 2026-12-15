@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="400" viewBox="0 0 760 400" font-family="Georgia, serif">
+<rect width="760" height="400" fill="#f3e9d2"/>
+<rect x="0" y="0" width="26" height="400" fill="#5d3b22"/>
+<text x="40" y="46" font-size="24" fill="#3a2a1a">ARA 647 — Sincronizador de Contatos</text>
+<text x="40" y="76" font-size="15" fill="#7a6a52">demo local: 8 entradas de 3 fontes · 5 contatos após a fusão · 15 passos no plano</text>
+<text x="40" y="124" font-size="15" fill="#3a2a1a">celular (vCard)</text><rect x="230" y="108" width="240" height="22" rx="4" fill="#7a4a2b"/><text x="482" y="124" font-size="15" fill="#3a2a1a">3</text>
+<text x="40" y="162" font-size="15" fill="#3a2a1a">gmail (CSV)</text><rect x="230" y="146" width="240" height="22" rx="4" fill="#a9743f"/><text x="482" y="162" font-size="15" fill="#3a2a1a">3</text>
+<text x="40" y="200" font-size="15" fill="#3a2a1a">trabalho (vCard)</text><rect x="230" y="184" width="160" height="22" rx="4" fill="#c99a5b"/><text x="402" y="200" font-size="15" fill="#3a2a1a">2</text>
+<text x="40" y="238" font-size="15" fill="#3a2a1a">agenda fundida</text><rect x="230" y="222" width="400" height="22" rx="4" fill="#4a3220"/><text x="642" y="238" font-size="15" fill="#3a2a1a">5</text>
+<text x="40" y="276" font-size="15" fill="#3a2a1a">duplicados fundidos</text><rect x="230" y="260" width="240" height="22" rx="4" fill="#2e7d6b"/><text x="482" y="276" font-size="15" fill="#3a2a1a">3</text>
+<text x="40" y="314" font-size="15" fill="#3a2a1a">conflitos</text><rect x="230" y="298" width="80" height="22" rx="4" fill="#b5533c"/><text x="322" y="314" font-size="15" fill="#3a2a1a">1</text>
+</svg>
